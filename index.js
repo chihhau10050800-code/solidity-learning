@@ -1,5 +1,8 @@
 const ticketPrice = 100;
 const quantity = 3;
-const total = ticketPrice * quantity;
+const discount = 50;
 
-console.log(`Total price: ${total}`);
+const subtotal = ticketPrice * quantity;
+const total = subtotal - discount;
+
+console.log(`Total price after discount: ${total}`);
