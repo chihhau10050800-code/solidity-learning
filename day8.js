@@ -15,5 +15,6 @@ else if(requestedQuantity>stock){
 else{
 const totalPrice = ticketPrice * requestedQuantity;
 stock = stock - requestedQuantity;
-console.log(totalPrice,stock);
+console.log("Total price:", totalPrice);
+console.log("Remaining stock:", stock);
 }
