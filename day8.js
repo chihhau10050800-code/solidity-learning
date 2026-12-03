@@ -1,7 +1,7 @@
 const saleOpen = true;
 const ticketPrice = 120;
 let stock = 8;
-const requestedQuantity = 0;
+const requestedQuantity = 2;
 
 if(!saleOpen){
     console.log("Sale is closed.");
